@@ -1,0 +1,9 @@
+version: "3.8"
+services:
+  bettersmpstatus:
+    image: node:26-alpine
+    command: sh -c "npm install && node ."
+    working_dir: /app
+    volumes:
+      - ./:/app
+    restart: unless-stopped

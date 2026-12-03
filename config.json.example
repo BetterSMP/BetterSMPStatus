@@ -1,0 +1,12 @@
+{
+    "token": "discord token here",
+    "server": {
+        "id": "discord server ID",
+        "status": "discord voice channel ID for showing status",
+        "player_count": "discord voice channel ID for showing player count"
+    },
+    "minecraft": {
+        "host": "minecraft server IP",
+        "version": "minecraft server version"
+    }
+}
