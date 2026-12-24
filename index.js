@@ -73,4 +73,4 @@ async function update(isOnline, players, max) {
     }
 }
 
-client.login();
+client.login(config.token);
